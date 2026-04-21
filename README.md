@@ -23,10 +23,12 @@ This is not a note-taking app. It is an infrastructure for human-AI knowledge tr
 ## The Three Pillars
 
 ### Analyze
-Any piece of knowledge — a lecture PDF, a research article, a web page — goes in raw and comes out structured. The AI generates a two-layer knowledge unit: a scannable overview (the key ideas in 2 minutes) and expandable deep-dive sections. Every unit carries metadata: topics, importance levels, prerequisites. This is not a summary. It is a living knowledge object.
+Any source of knowledge — a lecture, an article, a paper — goes in raw. What comes out is not a summary. The AI writes **code**: structured, interactive HTML that turns raw information into a rich knowledge experience. Visual hierarchy, color semantics, collapsible sections, importance signals — things that would take a human an hour to design manually, generated in seconds.
+
+This is the same principle behind Google's Disco project: use the LLM's ability to write code, not just text, to produce immersive and high-value artifacts that no plain-text summary could replicate. The output is a living knowledge object — and it is just one example of what an AI skill can produce. The architecture is open: different skills can generate different kinds of knowledge experiences for different types of content.
 
 ### Store
-Knowledge is useless if it is hard to edit. Every generated note lands in a Notion-style block editor — drag and drop blocks, rewrite sections, add color, link ideas. The structure the AI created is a starting point. The human refines it. The editor saves automatically. Nothing is lost.
+The AI is one editor. The human is the other. Every generated knowledge unit lands directly in a Notion-style block editor — drag and drop blocks, rewrite sections, add color, restructure ideas. The human refines what the AI created, adds personal insight, links to other notes. Neither the AI's structure nor the human's edits are lost. The editor saves automatically. The knowledge evolves.
 
 ### Link
 Each knowledge unit is embedded and indexed. The built-in MCP server exposes your entire Second Brain as a queryable context source. Any MCP-compatible AI — Claude Desktop, or your own — can call `search_brain("query")` and receive the most relevant knowledge units from your personal base. The AI can then reference your specific notes by title, with deep links, in its responses. Information transmission becomes a two-way street.
