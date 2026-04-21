@@ -1,0 +1,26 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.pyc
+backend/.env
+
+# Node
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
+frontend/.env.test
+
+# Playwright
+frontend/test-results/
+frontend/playwright-report/
+frontend/e2e/.auth/
+frontend/e2e/screenshots/
+
+# Build artifacts
+frontend/tsconfig.tsbuildinfo
+
+# OS
+.DS_Store
+*.log
+frontend/e2e/fixtures/test.pdf
